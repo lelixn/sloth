@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="./assets/sloth.svg" alt="Sloth" width="280" />
+<img width="870" height="472" alt="image" src="https://github.com/user-attachments/assets/9bb9bea9-1d0a-4f6e-bae4-1d0eac69c73b" />
+
 
 Sloth
 
